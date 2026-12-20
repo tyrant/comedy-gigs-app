@@ -16,8 +16,9 @@ set :job_template, '/bin/bash -l -c ":job"'
 job_type :rake, "cd :path && :environment_variable=:environment /home/noob/.rbenv/bin/rbenv exec bundle exec rake :task --silent :output"
 
 # Every source's import (Ticketmaster, Eventfinda, Skiddle), bios, a prune
-# of old gigs, then tours
-every 1.day, at: "2:00 am" do
+# of old gigs, then tours. 13:10 UTC is 2:10 am in NZ summer, when the sites
+# are quiet, and done before the monitor checks for missing runs at 14:00 UTC
+every 1.day, at: "1:10 pm" do
   rake "import:all"
 end
 
