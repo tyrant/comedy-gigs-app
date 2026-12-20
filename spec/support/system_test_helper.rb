@@ -50,5 +50,8 @@ RSpec.configure do |config|
     # The page works in the browser's local dates; keep them the same as the
     # specs' and the server's (UTC), wherever the specs run
     page.driver.browser.execute_cdp('Emulation.setTimezoneOverride', timezoneId: 'UTC')
+
+    # Granting one permission denies all the others, in every later spec too
+    page.driver.browser.execute_cdp('Browser.resetPermissions')
   end
 end
