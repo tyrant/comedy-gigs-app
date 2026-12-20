@@ -40,7 +40,7 @@ set :default_env, { path: "/home/noob/.nodenv/shims:$PATH" }
 # set :ssh_options, verify_host_key: :secure
 
 set :rbenv_path, "/home/noob/.rbenv"
-set :rbenv_ruby, "4.0.5"
+set :rbenv_ruby, "4.0.10"
 
 # Forward the local ssh agent so the server can pull this repo from GitHub
 # (the server's own deploy key is scoped to the blog repo only)
