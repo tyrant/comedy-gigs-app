@@ -20,6 +20,9 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
+# Ruby 4.0.10 ships psych 5.3.1; 5.5.4 fixes GHSA-cc8r-2g8f-7gh9, GHSA-g66p-mmhj-j648 and GHSA-jq8v-72r3-49jr
+gem "psych", ">= 5.5.4"
+
 # HTTP client for API requests
 gem "faraday"
 
